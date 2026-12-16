@@ -1,0 +1,14 @@
+**/.terraform/*
+.terraform*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+tfplan
+terraform/emulator_override.tf
+terraform/.terraform-emulator/
+emulator.tfstate*
+.DS_Store
+.idea/
+.vscode/
