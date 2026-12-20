@@ -3,5 +3,5 @@
   "full_name": "Abisoye Adenuga",
   "aws_account_id": "334298573726",
   "github_repo": "https://github.com/abisoyeadenuga999-ship-it/project-bedrock",
-  "store_url": "http://pending-alb-deploy.us-east-1.elb.amazonaws.com"
+  "store_url": "http://k8s-onlinebo-boutique-acadca723c-1044522528.us-east-1.elb.amazonaws.com"
 }
