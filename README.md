@@ -43,3 +43,7 @@ Run steps 1 to 3 at the end of every work session (and step 4 only after final g
 2. `helm uninstall kps -n monitoring`, `helm uninstall onlineboutique -n online-boutique` and `helm uninstall aws-load-balancer-controller -n kube-system`.
 3. `terraform destroy`.
 4. Delete the access key of `bedrock-dev-view` if Terraform did not, then empty and delete the state bucket.
+
+---
+
+*this page was created by me(BISOYE)*
