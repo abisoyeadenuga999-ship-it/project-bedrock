@@ -114,7 +114,10 @@ data "aws_iam_policy_document" "github_actions_assume" {
     condition {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repo}:*"]
+      values = [
+        "repo:${var.github_repo}:*",
+        "repo:abisoyeadenuga999-ship-it@267627587/project-bedrock@1502189308:*",
+      ]
     }
   }
 }
